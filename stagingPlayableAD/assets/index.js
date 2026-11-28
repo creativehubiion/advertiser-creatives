@@ -2,7 +2,7 @@
 // The current test build is hosted on the creative-mocks CDN.
 // To go back to Rob it live (iion-display-ad-tag/creatives/current/), revert this commit.
 (function () {
-  var CREATIVE = 'https://creative-mocks.iion.media/inapp-test/6p7nzbkp6g/g15/index.html';
+  var CREATIVE = 'https://creative-mocks.iion.media/inapp-test/6p7nzbkp6g/g16/index.html';
 
   function start() {
     var params = ['cb=' + Date.now()];
