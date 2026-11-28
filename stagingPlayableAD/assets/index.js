@@ -1,8 +1,8 @@
 // Test slot loader: opens the current test creative full screen inside the GAM tag.
-// Rob it live (three.js) is hosted at iion-display-ad-tag/creatives/current/.
-// To restore the previous game, revert this commit.
+// The current test build is hosted on the creative-mocks CDN.
+// To go back to Rob it live (iion-display-ad-tag/creatives/current/), revert this commit.
 (function () {
-  var CREATIVE = 'https://creativehubiion.github.io/iion-display-ad-tag/creatives/current/index.html';
+  var CREATIVE = 'https://creative-mocks.iion.media/inapp-test/6p7nzbkp6g/g15/index.html';
 
   function start() {
     var params = ['cb=' + Date.now()];
